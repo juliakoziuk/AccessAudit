@@ -1,0 +1,61 @@
+Табельний номер,ПІБ,Пошта,Посада,Статус
+E1001,Ткаченко Катерина,k.tkachenko@company.com,Support L1,Активний
+E1002,Василенко Анна,a.vasylenko@company.com,Support L1,Активний
+E1003,Бондар Андрій,a.bondar@company.com,Support L1,Активний
+E1004,Павленко Христина,kh.pavlenko@company.com,Support L1,Активний
+E1005,Мороз Дмитро,d.moroz@company.com,Support L1,Активний
+E1006,Шевчук Ліна,l.shevchuk@company.com,Support L1,Активний
+E1007,Зінченко Денис,d.zinchenko@company.com,Support L1,Активний
+E1008,Шевчук Наталія,n.shevchuk@company.com,Support L1,Активний
+E1009,Литвин Марія,m.lytvyn@company.com,Support L1,Активний
+E1010,Бондар Богдан,b.bondar@company.com,Support L1,Активний
+E1011,Бондар Сергій,s.bondar@company.com,Support L2,Активний
+E1012,Литвин Роман,r.lytvyn@company.com,Support L2,Активний
+E1013,Демченко Андрій,a.demchenko@company.com,Support L2,Активний
+E1014,Мельник Ліна,l.melnyk@company.com,Support L2,Активний
+E1015,Василенко Сергій,s.vasylenko@company.com,Support L2,Активний
+E1016,Левченко Дарина,d.levchenko@company.com,Support L2,Активний
+E1017,Левченко Андрій,a.levchenko@company.com,Support L2,Активний
+E1018,Поліщук Ліна,l.polishchuk@company.com,Support L2,Активний
+E1019,Лисенко Андрій,a.lysenko@company.com,Finance Analyst,Активний
+E1020,Павленко Андрій,a.pavlenko@company.com,Finance Analyst,Звільнений
+E1021,Ткаченко Артем,a.tkachenko@company.com,Finance Analyst,Активний
+E1022,Литвин Тарас,t.lytvyn@company.com,Finance Analyst,Активний
+E1023,Павленко Ірина,i.pavlenko@company.com,Finance Analyst,Активний
+E1024,Павленко Тарас,t.pavlenko@company.com,Developer,Активний
+E1025,Сидоренко Христина,kh.sydorenko@company.com,Developer,Активний
+E1026,Мельник Олег,o.melnyk@company.com,Developer,Активний
+E1027,Левченко Ліна,l.levchenko@company.com,Developer,Активний
+E1028,Олійник Дарина,d.oliinyk@company.com,Developer,Активний
+E1029,Мельник Віктор,v.melnyk@company.com,Developer,Активний
+E1030,Остапчук Роман,r.ostapchuk@company.com,Developer,Активний
+E1031,Левченко Марія,m.levchenko@company.com,Developer,Активний
+E1032,Петренко Андрій,a.petrenko@company.com,Developer,Активний
+E1033,Кузьменко Наталія,n.kuzmenko@company.com,Developer,Активний
+E1034,Федоренко Богдан,b.fedorenko@company.com,DevOps,Активний
+E1035,Марченко Катерина,k.marchenko@company.com,DevOps,Активний
+E1036,Білик Ліна,l.bilyk@company.com,DevOps,Активний
+E1037,Мороз Софія,s.moroz@company.com,DevOps,Активний
+E1038,Лисенко Тарас,t.lysenko@company.com,Security Analyst,У відпустці
+E1039,Кравець Євген,ie.kravets@company.com,Security Analyst,Активний
+E1040,Федоренко Вікторія,v.fedorenko@company.com,Security Analyst,Активний
+E1041,Савчук Ліна,l.savchuk@company.com,Support L1,Активний
+E1042,Кузьменко Оксана,o.kuzmenko@company.com,Support L1,Звільнений
+E1043,Руденко Світлана,s.rudenko@company.com,Support L1,Активний
+E1044,Марченко Назар,n.marchenko@company.com,Support L1,Активний
+E1045,Петренко Тарас,t.petrenko@company.com,Support L1,Звільнений
+E1046,Мельник Марія,m.melnyk@company.com,Support L1,Активний
+E1047,Литвин Оксана,o.lytvyn@company.com,Support L1,Звільнений
+E1048,Федоренко Олег,o.fedorenko@company.com,Support L1,У відпустці
+E1049,Кузьменко Денис,d.kuzmenko@company.com,Support L1,Активний
+E1050,Шевчук Богдан,b.shevchuk@company.com,Support L1,Активний
+E1051,Бондар Ігор,i.bondar@company.com,Support L2,Активний
+E1052,Климченко Ліна,l.klymchenko@company.com,Support L2,Активний
+E1053,Демченко Світлана,s.demchenko@company.com,Support L2,Активний
+E1054,Руденко Катерина,k.rudenko@company.com,Support L2,Активний
+E1055,Мороз Вікторія,v.moroz@company.com,Support L2,Активний
+E1056,Кузьменко Павло,p.kuzmenko@company.com,Support L2,Активний
+E1057,Бондар Христина,kh.bondar@company.com,Support L2,У відпустці
+E1058,Кузьменко Юлія,iu.kuzmenko@company.com,Support L2,Активний
+E1059,Сидоренко Вікторія,v.sydorenko@company.com,Finance Analyst,Активний
+E1060,Шевчук Марія,m.shevchuk@company.com,Finance Analyst,Активний
