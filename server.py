@@ -65,8 +65,10 @@ def policy_text():
     return {"text": engine.policy_to_text(engine.load_policy())}
 
 
-# приклади файлів для кнопки «Спробувати на прикладі»
-app.mount("/api/sample", StaticFiles(directory=ROOT / "sample_data"), name="sample")
+# приклади файлів для кнопки «Спробувати на прикладі»; без папки sample_data сервер усе одно стартує
+SAMPLES = ROOT / "sample_data"
+if SAMPLES.is_dir():
+    app.mount("/api/sample", StaticFiles(directory=SAMPLES), name="sample")
 
 # зібраний фронтенд (після `npm run build`) віддається цим же сервером
 if DIST.exists():
@@ -77,6 +79,8 @@ if DIST.exists():
 
     @app.get("/{path:path}")
     def spa(path: str):
+        if path.startswith("api/"):  # неіснуючий API-маршрут — не підсовуємо йому index.html
+            raise HTTPException(404, "Не знайдено.")
         target = (DIST / path).resolve()
         if path and target.is_file() and DIST.resolve() in target.parents:
             return FileResponse(target, headers=NO_CACHE)
